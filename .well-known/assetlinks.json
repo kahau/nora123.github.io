@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "relation": [
+      "delegate_premission/common.handle_all_urls",
+      "delegate_premission/common.get_login_creds"
+    ],
+    "target" : {
+      "namespace": "android_app",
+      "package_name" : "ae.hsbc.hsbcuae.cert",
+      "sha256_cert_fingerprints": ["6A:A0:CB:24:3B:96:A7:45:5B:5F:5B:B0:7A:18:41:57:8A:72:46:5B:BD:7E:63:CE:30:72:89:AA:F4:F8:68:1C"]
+  }
+]
